@@ -1,4 +1,4 @@
-using JSON3: JSON3
+using JSON: JSON
 
 export jsonify
 
@@ -89,13 +89,5 @@ function jsonify(str; pretty=true)
     lines = split(str, '\n')
     # Start parsing from the first line
     parsed_structure, _ = _parse_block(lines, 1)
-    # Use JSON3 to serialize the resulting Julia Dict into a JSON string
-    if pretty
-        # JSON3.pretty requires an IO buffer
-        buf = IOBuffer()
-        JSON3.pretty(buf, parsed_structure)
-        return String(take!(buf))
-    else
-        return JSON3.write(parsed_structure)
-    end
+    return JSON.json(parsed_structure; pretty=pretty)
 end
