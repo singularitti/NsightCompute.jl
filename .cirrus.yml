@@ -6,10 +6,8 @@ task:
     folder: ~/.julia/artifacts
   env:
     matrix:
-      - JULIA_VERSION: 1.10
-      - JULIA_VERSION: 1.6
-      - JULIA_VERSION: 1.7
-      - JULIA_VERSION: 1.8
+      - JULIA_VERSION: "1.10"
+      - JULIA_VERSION: "1.13"
   allow_failures: $JULIA_VERSION == 'nightly'
   install_script:
     - sh -c "$(fetch https://raw.githubusercontent.com/ararslan/CirrusCI.jl/master/bin/install.sh -o -)"
