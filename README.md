@@ -39,7 +39,7 @@ julia> import Pkg; Pkg.add("NsightCompute")
 
 ## Project status
 
-The package is developed for and tested against Julia `v1.6` and above on Linux, macOS, and
+The package is developed for and tested against Julia `v1.10` and above on Linux, macOS, and
 Windows.
 
 ## Questions and contributions
