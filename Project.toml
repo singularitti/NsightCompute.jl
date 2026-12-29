@@ -4,9 +4,8 @@ version = "1.0.0-DEV"
 authors = ["singularitti <singularitti@outlook.com> and contributors"]
 
 [deps]
-JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
 RecipesBase = "3cdcf5f2-1ef4-517c-9805-6587b60abb01"
-StructTypes = "856f2bd8-1eba-4b0a-8007-ebc267875bd4"
 Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
 
 [weakdeps]
@@ -16,11 +15,10 @@ DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
 DataFramesExt = "DataFrames"
 
 [compat]
-JSON3 = "1.14.3"
+JSON = "1.15"
 RecipesBase = "1.3.4"
-StructTypes = "1.11.0"
 Tables = "1.12.1"
-julia = "1.6.7"
+julia = "1.10"
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
